@@ -1,0 +1,210 @@
+{
+  "labels": [
+    {
+      "name": "feature",
+      "color": "0E8A16"
+    },
+    {
+      "name": "use-case",
+      "color": "1D76DB"
+    },
+    {
+      "name": "non-functional",
+      "color": "F9D0C4"
+    },
+    {
+      "name": "bug",
+      "color": "D73A4A"
+    },
+    {
+      "name": "change-request",
+      "color": "B60205"
+    },
+    {
+      "name": "NEED-01",
+      "color": "0B2E59"
+    },
+    {
+      "name": "NEED-02",
+      "color": "0B2E59"
+    },
+    {
+      "name": "NEED-03",
+      "color": "0B2E59"
+    },
+    {
+      "name": "P0-Critical",
+      "color": "B60205"
+    },
+    {
+      "name": "P1-High",
+      "color": "D93F0B"
+    },
+    {
+      "name": "P2-Medium",
+      "color": "FBCA04"
+    },
+    {
+      "name": "P3-Low",
+      "color": "0E8A16"
+    },
+    {
+      "name": "needs-analysis",
+      "color": "5319E7"
+    },
+    {
+      "name": "ready-for-dev",
+      "color": "006B75"
+    },
+    {
+      "name": "in-progress",
+      "color": "FBCA04"
+    },
+    {
+      "name": "blocked",
+      "color": "D73A4A"
+    },
+    {
+      "name": "FURPS-F",
+      "color": "BFDADC"
+    },
+    {
+      "name": "FURPS-U",
+      "color": "BFDADC"
+    },
+    {
+      "name": "FURPS-R",
+      "color": "BFDADC"
+    },
+    {
+      "name": "FURPS-P",
+      "color": "BFDADC"
+    },
+    {
+      "name": "FURPS-S",
+      "color": "BFDADC"
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Phase 1 — MVP",
+      "description": "Tháng 1–4"
+    },
+    {
+      "title": "Phase 2 — Enhanced",
+      "description": "Tháng 5–8"
+    },
+    {
+      "title": "Phase 3 — Advanced",
+      "description": "Tháng 9–12"
+    }
+  ],
+  "issues": [
+    {
+      "title": "[NEED-01] Tự động hóa đăng ký môn học",
+      "body": "## Nhu cầu\nNEED-01 — Rút thời gian xử lý đăng ký từ 5 ngày xuống dưới 1 ngày.\n## Phạm vi và tiêu chí nghiệm thu\nPhòng Đào tạo đo từ lúc nhận yêu cầu đến lúc trả kết quả. Mỗi hồ sơ hợp lệ phải có kết quả trong 24 giờ, không nhập lại dữ liệu.\n## Kano và phụ thuộc\nPerformance • Cần dữ liệu lớp mở và lịch học.\n## Yêu cầu con\n- [ ] #3 FEAT-01\n- [ ] #4 FEAT-02",
+      "labels": [
+        "feature",
+        "NEED-01",
+        "P0-Critical",
+        "FURPS-F",
+        "needs-analysis"
+      ],
+      "milestone": 1
+    },
+    {
+      "title": "[NEED-02] Minh bạch thông tin đào tạo",
+      "body": "## Nhu cầu\nNEED-02 — Sinh viên cần tự tra cứu đúng chương trình áp dụng cho khóa học.\n## Phạm vi và tiêu chí nghiệm thu\nSinh viên xem được toàn bộ học phần bắt buộc và tự chọn theo bản đã công bố. Đối chiếu mã môn và số tín chỉ với bản gốc phải khớp.\n## Kano và phụ thuộc\nBasic • Cần chương trình đã duyệt.\n## Yêu cầu con\n- [ ] #5 FEAT-03",
+      "labels": [
+        "feature",
+        "NEED-02",
+        "P1-High",
+        "FURPS-F",
+        "needs-analysis"
+      ],
+      "milestone": 2
+    },
+    {
+      "title": "[FEAT-01] Đăng ký trực tuyến",
+      "body": "## Nhu cầu\n#1 NEED-01 — Rút thời gian xử lý đăng ký từ 5 ngày xuống dưới 1 ngày.\n## Phạm vi và tiêu chí nghiệm thu\nSinh viên chọn lớp. Hệ thống kiểm tra tiên quyết, lịch và chỗ trống trước khi lưu. Không cho phép đăng ký trùng.\n## Kano và phụ thuộc\nBasic • Cần lịch từ #4 và danh sách lớp mở.\n## Yêu cầu con\n- [ ] #6 UC-DK-01",
+      "labels": [
+        "feature",
+        "NEED-01",
+        "P0-Critical",
+        "FURPS-F",
+        "ready-for-dev"
+      ],
+      "milestone": 1
+    },
+    {
+      "title": "[FEAT-02] Xếp thời khóa biểu",
+      "body": "## Nhu cầu\n#1 NEED-01 — Rút thời gian xử lý đăng ký từ 5 ngày xuống dưới 1 ngày.\n## Phạm vi và tiêu chí nghiệm thu\nCán bộ lập lịch theo phòng và giảng viên. Không cho lưu hai lớp trùng phòng hoặc giảng viên trong cùng ca.\n## Kano và phụ thuộc\nBasic • Chờ Phòng Đào tạo xác nhận danh sách phòng và ca học.\n## Yêu cầu con\n- [ ] #7 UC-TKB-01",
+      "labels": [
+        "feature",
+        "NEED-01",
+        "P0-Critical",
+        "FURPS-F",
+        "needs-analysis",
+        "blocked"
+      ],
+      "milestone": 1
+    },
+    {
+      "title": "[FEAT-03] Tra cứu chương trình đào tạo",
+      "body": "## Nhu cầu\n#2 NEED-02 — Sinh viên cần tự tra cứu đúng chương trình áp dụng cho khóa học.\n## Phạm vi và tiêu chí nghiệm thu\nSinh viên chọn ngành và khóa để xem môn, nhóm môn và tín chỉ. Chỉ hiển thị phiên bản đã công bố.\n## Kano và phụ thuộc\nPerformance • Cần danh mục ngành và khóa.\n## Yêu cầu con\n- [ ] #8 UC-CT-01",
+      "labels": [
+        "feature",
+        "NEED-02",
+        "P1-High",
+        "FURPS-F",
+        "needs-analysis"
+      ],
+      "milestone": 2
+    },
+    {
+      "title": "[UC-DK-01] Đăng ký lớp học phần",
+      "body": "## FEAT cha\n#3 FEAT-01\n## User Story\nLà sinh viên, tôi muốn đăng ký lớp còn chỗ để lập kế hoạch học kỳ.\n## Tiền điều kiện\nĐã đăng nhập đúng vai trò. Đợt đăng ký đang mở.\n## Luồng chính\n1. Chọn học kỳ và lớp.\n2. Kiểm tra tiên quyết, lịch, đăng ký trùng và sĩ số.\n3. Xác nhận và lưu đăng ký, cập nhật số chỗ.\n## Tiêu chí chấp nhận và ngoại lệ\n- [ ] Khi lớp còn 1 chỗ và hai sinh viên đủ điều kiện xác nhận đồng thời, chỉ một người thành công, lớp còn 0 chỗ.\n- [ ] Nếu thiếu tiên quyết, trùng lịch hoặc đã đăng ký, báo đúng lý do và giữ nguyên sĩ số.",
+      "labels": [
+        "use-case",
+        "NEED-01",
+        "P0-Critical",
+        "FURPS-F",
+        "ready-for-dev"
+      ],
+      "milestone": 1
+    },
+    {
+      "title": "[UC-TKB-01] Xếp lịch lớp học phần",
+      "body": "## FEAT cha\n#4 FEAT-02\n## User Story\nLà cán bộ đào tạo, tôi muốn phân phòng và ca để tránh xung đột lịch.\n## Tiền điều kiện\nĐã đăng nhập đúng vai trò. Đã có lớp và giảng viên.\n## Luồng chính\n1. Chọn lớp, phòng, ca và giảng viên.\n2. Kiểm tra sức chứa và lịch phòng, lịch giảng viên.\n3. Lưu và hiển thị lịch lớp.\n## Tiêu chí chấp nhận và ngoại lệ\n- [ ] Nếu phòng đủ chỗ và lịch trống, lưu đúng một ca.\n- [ ] Nếu trùng phòng, trùng giảng viên hoặc thiếu chỗ, báo lỗi và không lưu. Chờ xác nhận danh sách phòng và ca.",
+      "labels": [
+        "use-case",
+        "NEED-01",
+        "P0-Critical",
+        "FURPS-F",
+        "needs-analysis",
+        "blocked"
+      ],
+      "milestone": 1
+    },
+    {
+      "title": "[UC-CT-01] Xem chương trình theo khóa",
+      "body": "## FEAT cha\n#5 FEAT-03\n## User Story\nLà sinh viên, tôi muốn xem chương trình của khóa mình để chọn môn đúng lộ trình.\n## Tiền điều kiện\nĐã đăng nhập đúng vai trò. Đã có ngành và khóa tuyển sinh.\n## Luồng chính\n1. Chọn ngành và khóa.\n2. Tìm phiên bản đã công bố.\n3. Hiển thị học phần theo kỳ và tổng tín chỉ.\n## Tiêu chí chấp nhận và ngoại lệ\n- [ ] Khi có bản công bố, tổng tín chỉ khớp danh mục từng kỳ.\n- [ ] Nếu chưa công bố, hiển thị thông báo và không lộ bản nháp.",
+      "labels": [
+        "use-case",
+        "NEED-02",
+        "P1-High",
+        "FURPS-F",
+        "needs-analysis"
+      ],
+      "milestone": 2
+    }
+  ],
+  "files": {
+    ".github/ISSUE_TEMPLATE/feature-request.md": "---\nname: Feature Request\nabout: Ghi nhận NEED hoặc FEAT\ntitle: \"[FEAT-xx] \"\nlabels: feature\n---\n\n## Nhu cầu và liên kết cha\n<!-- Điền nội dung -->\n\n## Phạm vi và tiêu chí nghiệm thu\n<!-- Điền nội dung -->\n\n## Stakeholder\n<!-- Điền nội dung -->\n\n## Kano và phụ thuộc\n<!-- Điền nội dung -->\n\n## Yêu cầu con\n- [ ] # ...",
+    ".github/ISSUE_TEMPLATE/user-story.md": "---\nname: User Story\nabout: Đặc tả ca sử dụng\ntitle: \"[UC-XX-xx] \"\nlabels: use-case\n---\n\n## FEAT cha\n# ... FEAT-xx\n\n## User Story\n<!-- Điền nội dung -->\n\n## Tiền điều kiện\n<!-- Điền nội dung -->\n\n## Luồng chính\n<!-- Điền nội dung -->\n\n## Tiêu chí chấp nhận và ngoại lệ\n<!-- Điền nội dung -->\n\n## Hậu điều kiện\n<!-- Điền nội dung -->",
+    ".github/ISSUE_TEMPLATE/bug-report.md": "---\nname: Bug Report\nabout: Báo lỗi\ntitle: \"[BUG-xx] \"\nlabels: bug\n---\n\n## UC liên quan\n<!-- Điền nội dung -->\n\n## Môi trường\n<!-- Điền nội dung -->\n\n## Các bước tái hiện\n<!-- Điền nội dung -->\n\n## Kết quả mong đợi\n<!-- Điền nội dung -->\n\n## Kết quả thực tế\n<!-- Điền nội dung -->\n\n## Mức độ và minh chứng\n<!-- Điền nội dung -->",
+    ".github/ISSUE_TEMPLATE/change-request.md": "---\nname: Change Request\nabout: Đề xuất thay đổi\ntitle: \"[CR-xx] \"\nlabels: change-request\n---\n\n## Người đề xuất và ngày\n<!-- Điền nội dung -->\n\n## Yêu cầu gốc\n<!-- Điền nội dung -->\n\n## Thay đổi và lý do\n<!-- Điền nội dung -->\n\n## Tác động đến yêu cầu, thiết kế, kiểm thử và lịch\n<!-- Điền nội dung -->\n\n## Đề xuất xử lý\n<!-- Điền nội dung -->\n\n## Quyết định CCB, người duyệt và ngày\n<!-- Điền nội dung -->",
+    ".github/ISSUE_TEMPLATE/config.yml": "blank_issues_enabled: false\n",
+    "README.md": "# TMS • Hệ thống quản lý đào tạo ICTU\nAMS331 | Phân tích và quản lý yêu cầu | 12 tháng | 3 BA, 5 Dev, 2 QA, 1 PO và 1 RE Lead\n\n## Ma trận truy vết\n|Nhu cầu|Tính năng|Ca sử dụng|Kiểm thử|\n|---|---|---|---|\n|#1 NEED-01|#3 FEAT-01|#6 UC-DK-01|TC01 – tranh chỗ cuối, TC02 – thiếu tiên quyết|\n|#1 NEED-01|#4 FEAT-02|#7 UC-TKB-01|TC03 – lịch hợp lệ, TC04 – trùng phòng|\n|#2 NEED-02|#5 FEAT-03|#8 UC-CT-01|TC05 – tổng tín chỉ, TC06 – bản nháp|\n\n## Kế hoạch\n- Phase 1 — MVP (tháng 1–4) • Đăng ký và xếp lịch\n- Phase 2 — Enhanced (tháng 5–8) • Tra cứu chương trình\n- Phase 3 — Advanced (tháng 9–12) • Cảnh báo học vụ và báo cáo. Chưa có issue trong mẫu.\n\n## Tự kiểm tra 5.3.10\n1. Theo bảng mô phỏng, Backlog có 3 thẻ (#2, #5, #8), In Analysis có 3 (#1, #4, #7), Specified có 2 (#3, #6). Ba cột cuối đều trống vì chưa có bằng chứng triển khai. #4 và #7 bị blocked do thiếu xác nhận phòng và ca. Dev có thể bắt đầu #6 với dữ liệu lịch mẫu vì đã có tiêu chí nghiệm thu và nhãn ready-for-dev. Tích hợp cần lịch thật từ #4.\n2. Template giúp người viết nhớ các trường như FEAT cha và tiêu chí nghiệm thu. Actions kiểm tra xem số issue có trỏ đúng FEAT và FEAT có liên kết ngược hay không. Có thể dùng riêng từng công cụ. Chỉ dùng mẫu vẫn có thể để trống, chỉ dùng Actions thì người viết phải sửa lỗi sau khi gửi.\n3. Auto-add bỏ sót UC thiếu nhãn. Check Traceability quét cả tiêu đề UC và mục FEAT cha khi mở, sửa hoặc vào 09 giờ thứ Hai giờ Việt Nam. BA xem lỗi ở Actions, bổ sung nhãn và hai liên kết rồi chạy lại. Nếu cả tiêu đề và nội dung đều không nhận diện được UC, BA rà soát các issue needs-analysis chưa có nhãn loại.\n4. Xem mã đầy đủ trong .github/workflows/analysis.yml. Khi mở issue thường, workflow thêm needs-analysis. Với bug, điều kiện của job sai nên bỏ qua. Sau khi duyệt, BA gỡ needs-analysis và thêm ready-for-dev.\n5. Với 12 người và 80 UC, nhóm có thể chia bộ lọc theo phase, NEED và người phụ trách. Khi một FEAT thay đổi, khó tổng hợp UC và test bị ảnh hưởng nếu chỉ dựa vào liên kết tay. RE Lead duyệt ma trận mỗi tuần, QA cập nhật mã test, BA ghi thay đổi bằng CR. Khi cần bắt buộc phê duyệt nhiều cấp hoặc quản lý nhiều baseline, cân nhắc công cụ RM chuyên dụng.\n\n## Chi tiết 8 issue\n### #1 [NEED-01] Tự động hóa đăng ký môn học\nIn Analysis • Phase 1 — MVP • feature, NEED-01, P0-Critical, FURPS-F, needs-analysis\n\n#### Nhu cầu\nNEED-01 — Rút thời gian xử lý đăng ký từ 5 ngày xuống dưới 1 ngày.\n#### Phạm vi và tiêu chí nghiệm thu\nPhòng Đào tạo đo từ lúc nhận yêu cầu đến lúc trả kết quả. Mỗi hồ sơ hợp lệ phải có kết quả trong 24 giờ, không nhập lại dữ liệu.\n#### Kano và phụ thuộc\nPerformance • Cần dữ liệu lớp mở và lịch học.\n#### Yêu cầu con\n- [ ] #3 FEAT-01\n- [ ] #4 FEAT-02\n\n### #2 [NEED-02] Minh bạch thông tin đào tạo\nBacklog • Phase 2 — Enhanced • feature, NEED-02, P1-High, FURPS-F, needs-analysis\n\n#### Nhu cầu\nNEED-02 — Sinh viên cần tự tra cứu đúng chương trình áp dụng cho khóa học.\n#### Phạm vi và tiêu chí nghiệm thu\nSinh viên xem được toàn bộ học phần bắt buộc và tự chọn theo bản đã công bố. Đối chiếu mã môn và số tín chỉ với bản gốc phải khớp.\n#### Kano và phụ thuộc\nBasic • Cần chương trình đã duyệt.\n#### Yêu cầu con\n- [ ] #5 FEAT-03\n\n### #3 [FEAT-01] Đăng ký trực tuyến\nSpecified • Phase 1 — MVP • feature, NEED-01, P0-Critical, FURPS-F, ready-for-dev\n\n#### Nhu cầu\n#1 NEED-01 — Rút thời gian xử lý đăng ký từ 5 ngày xuống dưới 1 ngày.\n#### Phạm vi và tiêu chí nghiệm thu\nSinh viên chọn lớp. Hệ thống kiểm tra tiên quyết, lịch và chỗ trống trước khi lưu. Không cho phép đăng ký trùng.\n#### Kano và phụ thuộc\nBasic • Cần lịch từ #4 và danh sách lớp mở.\n#### Yêu cầu con\n- [ ] #6 UC-DK-01\n\n### #4 [FEAT-02] Xếp thời khóa biểu\nIn Analysis • Phase 1 — MVP • feature, NEED-01, P0-Critical, FURPS-F, needs-analysis, blocked\n\n#### Nhu cầu\n#1 NEED-01 — Rút thời gian xử lý đăng ký từ 5 ngày xuống dưới 1 ngày.\n#### Phạm vi và tiêu chí nghiệm thu\nCán bộ lập lịch theo phòng và giảng viên. Không cho lưu hai lớp trùng phòng hoặc giảng viên trong cùng ca.\n#### Kano và phụ thuộc\nBasic • Chờ Phòng Đào tạo xác nhận danh sách phòng và ca học.\n#### Yêu cầu con\n- [ ] #7 UC-TKB-01\n\n### #5 [FEAT-03] Tra cứu chương trình đào tạo\nBacklog • Phase 2 — Enhanced • feature, NEED-02, P1-High, FURPS-F, needs-analysis\n\n#### Nhu cầu\n#2 NEED-02 — Sinh viên cần tự tra cứu đúng chương trình áp dụng cho khóa học.\n#### Phạm vi và tiêu chí nghiệm thu\nSinh viên chọn ngành và khóa để xem môn, nhóm môn và tín chỉ. Chỉ hiển thị phiên bản đã công bố.\n#### Kano và phụ thuộc\nPerformance • Cần danh mục ngành và khóa.\n#### Yêu cầu con\n- [ ] #8 UC-CT-01\n\n### #6 [UC-DK-01] Đăng ký lớp học phần\nSpecified • Phase 1 — MVP • use-case, NEED-01, P0-Critical, FURPS-F, ready-for-dev\n\n#### FEAT cha\n#3 FEAT-01\n#### User Story\nLà sinh viên, tôi muốn đăng ký lớp còn chỗ để lập kế hoạch học kỳ.\n#### Tiền điều kiện\nĐã đăng nhập đúng vai trò. Đợt đăng ký đang mở.\n#### Luồng chính\n1. Chọn học kỳ và lớp.\n2. Kiểm tra tiên quyết, lịch, đăng ký trùng và sĩ số.\n3. Xác nhận và lưu đăng ký, cập nhật số chỗ.\n#### Tiêu chí chấp nhận và ngoại lệ\n- [ ] Khi lớp còn 1 chỗ và hai sinh viên đủ điều kiện xác nhận đồng thời, chỉ một người thành công, lớp còn 0 chỗ.\n- [ ] Nếu thiếu tiên quyết, trùng lịch hoặc đã đăng ký, báo đúng lý do và giữ nguyên sĩ số.\n\n### #7 [UC-TKB-01] Xếp lịch lớp học phần\nIn Analysis • Phase 1 — MVP • use-case, NEED-01, P0-Critical, FURPS-F, needs-analysis, blocked\n\n#### FEAT cha\n#4 FEAT-02\n#### User Story\nLà cán bộ đào tạo, tôi muốn phân phòng và ca để tránh xung đột lịch.\n#### Tiền điều kiện\nĐã đăng nhập đúng vai trò. Đã có lớp và giảng viên.\n#### Luồng chính\n1. Chọn lớp, phòng, ca và giảng viên.\n2. Kiểm tra sức chứa và lịch phòng, lịch giảng viên.\n3. Lưu và hiển thị lịch lớp.\n#### Tiêu chí chấp nhận và ngoại lệ\n- [ ] Nếu phòng đủ chỗ và lịch trống, lưu đúng một ca.\n- [ ] Nếu trùng phòng, trùng giảng viên hoặc thiếu chỗ, báo lỗi và không lưu. Chờ xác nhận danh sách phòng và ca.\n\n### #8 [UC-CT-01] Xem chương trình theo khóa\nBacklog • Phase 2 — Enhanced • use-case, NEED-02, P1-High, FURPS-F, needs-analysis\n\n#### FEAT cha\n#5 FEAT-03\n#### User Story\nLà sinh viên, tôi muốn xem chương trình của khóa mình để chọn môn đúng lộ trình.\n#### Tiền điều kiện\nĐã đăng nhập đúng vai trò. Đã có ngành và khóa tuyển sinh.\n#### Luồng chính\n1. Chọn ngành và khóa.\n2. Tìm phiên bản đã công bố.\n3. Hiển thị học phần theo kỳ và tổng tín chỉ.\n#### Tiêu chí chấp nhận và ngoại lệ\n- [ ] Khi có bản công bố, tổng tín chỉ khớp danh mục từng kỳ.\n- [ ] Nếu chưa công bố, hiển thị thông báo và không lộ bản nháp."
+  }
+}
