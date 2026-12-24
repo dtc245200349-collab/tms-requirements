@@ -11,48 +11,20 @@ permissions:
   contents: read
   issues: read
 jobs:
-  initialize:
-    if: github.event_name == 'push'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      issues: write
-    steps:
-      - uses: actions/github-script@v7
-        with:
-          script: |
-            const r=context.repo, api=github.rest.issues, files=github.rest.repos
-            const data=JSON.parse(Buffer.from((await files.getContent({...r,path:'tms.json'})).data.content,'base64').toString())
-            if((await api.listForRepo({...r,state:'all'})).data.length) return
-            for(const l of data.labels){
-              if(l.name==='bug') await api.updateLabel({...r,...l})
-              else await api.createLabel({...r,...l})
-            }
-            for(const m of data.milestones) await api.createMilestone({...r,...m})
-            for(const [i,x] of data.issues.entries()){
-              const {number}= (await api.create({...r,...x})).data
-              if(number!==i+1) throw Error('Unexpected issue number')
-            }
-            for(const [path,body] of Object.entries(data.files)){
-              const sha=path==='README.md'?(await files.getContent({...r,path})).data.sha:undefined
-              await files.createOrUpdateFileContents({...r,path,sha,message:'TMS • '+path,content:Buffer.from(body.replace("analysis.yml","tms.yml").replace("bảng mô phỏng","kế hoạch ban đầu")).toString('base64')})
-            }
   label:
     if: github.event.action == 'opened' && !contains(github.event.issue.labels.*.name, 'bug')
     runs-on: ubuntu-latest
     permissions:
       issues: write
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@v8
         with:
           script: |
             await github.rest.issues.addLabels({...context.repo,issue_number:context.issue.number,labels:['needs-analysis']})
   audit:
-    needs: initialize
-    if: always() && needs.initialize.result != 'failure'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@v8
         with:
           script: |
             const all=(await github.paginate(github.rest.issues.listForRepo,{...context.repo,state:'all',per_page:100})).filter(x=>!x.pull_request)
